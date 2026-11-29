@@ -12,8 +12,9 @@
     h1{font-size:clamp(2rem,7vw,3rem);margin:0 0 8px}
     p{color:#d1d5db;margin:0 0 20px}
     video{width:100%;height:auto;max-height:75vh;background:#000;border-radius:18px;box-shadow:0 12px 40px #0008}
-    button{display:block;width:100%;margin:18px auto 0;border:0;border-radius:999px;padding:17px 24px;font-size:1.1rem;font-weight:800;background:#f9a8d4;color:#3b0826;cursor:pointer}
-    #message{margin-top:16px}
+    button{display:inline-block;width:auto;margin:12px auto 0;border:1px solid #ffffff45;border-radius:999px;padding:8px 14px;font-size:.85rem;font-weight:600;background:#ffffff12;color:#fce7f3;cursor:pointer}
+    button:active{background:#ffffff24}
+    #message{margin-top:12px;font-size:.9rem}
   </style>
 </head>
 <body>
@@ -25,7 +26,7 @@
       Ton navigateur ne prend pas en charge la vidéo.
     </video>
     <p id="message">Tentative de lecture automatique… ❤️</p>
-    <button id="listen" type="button">Écouter le souvenir ❤️</button>
+    <button id="listen" type="button">Écouter ❤️</button>
   </main>
   <script>
     const video = document.getElementById('souvenir');
@@ -40,7 +41,7 @@
         message.textContent = 'Bonne écoute ❤️';
       } catch (error) {
         button.hidden = false;
-        message.textContent = 'Pour entendre le son, touche le bouton juste ici. ❤️';
+        message.textContent = 'Pour entendre le son, touche « Écouter ». ❤️';
       }
     }
 
