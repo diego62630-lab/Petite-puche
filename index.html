@@ -16,18 +16,11 @@
   <main>
     <h1>Pour toi, Petite Puche ❤️</h1>
     <p>Un petit souvenir à regarder et à écouter.</p>
-    <video id="souvenir" controls playsinline preload="auto" autoplay>
-      <source src="photo-avec-son.mp4" type="video/mp4">
+    <video id="souvenir" controls playsinline preload="auto">
+      <source src="photo_avec_son-1.mp4" type="video/mp4">
       Ton navigateur ne prend pas en charge la vidéo.
     </video>
-    <button id="play">▶ Écouter le souvenir</button>
+    <p>Appuie sur lecture pour lancer la vidéo et entendre le son.</p>
   </main>
-  <script>
-    const video = document.getElementById('souvenir');
-    const play = document.getElementById('play');
-    video.play().catch(() => { play.hidden = false; });
-    play.addEventListener('click', () => video.play());
-    video.addEventListener('play', () => { play.hidden = true; });
-  </script>
 </body>
 </html>
